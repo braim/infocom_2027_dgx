@@ -1,4 +1,4 @@
-# SPLINTER — Reproduction Code
+# SPLINTER — Reproduction Code for DGX Spark
 
 This repository contains the reproduction code for the paper
 
