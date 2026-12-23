@@ -16,7 +16,7 @@ authors:
     given-names: "Siamak"
     affiliation: "The University of Queensland, Australia"
 license: MIT
-repository-code: "https://github.com/braim/infocom_2027"
+repository-code: "https://github.com/braim/infocom-2027"
 preferred-citation:
   type: conference-paper
   title: "SPLINTER: SPLINe TransfER for Auditable Cross-Network Intrusion Detection"
